@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulario · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="./" data-id="formulario" class="on" aria-current="page"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../cinematica/">Cinemática</a></h5>
+<a href="../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../dinamica/">Dinámica</a></h5>
+<a href="../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../energia/">Trabajo y energía</a></h5>
+<a href="../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../simuladores/">Simuladores</a></h5>
+<a href="../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../examenes/">Exámenes resueltos</a></h5>
+<a href="../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../practica/">Práctica</a></h5>
+<a href="../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="formulario" data-g="Empezá acá" data-t="Formulario">
+<div class="crumb">Empezá acá › Formulario</div>
+<h1>Formulario completo</h1>
+<p class="lead">Todo lo del módulo en una página. Con \(g = 10\ \text{m/s}^2\), \(\sin 30^\circ = 0{,}5\), \(\cos 30^\circ \approx 0{,}866\).</p>
+<h2>Cinemática</h2>
+<div class="grid">
+<div class="card"><h4>MRU (velocidad constante)</h4>\[x(t)=x_0+v\,t\]\[v=\text{cte},\quad a=0\]</div>
+<div class="card"><h4>MRUV (aceleración constante)</h4>\[x(t)=x_0+v_0t+\tfrac12 a t^2\]\[v(t)=v_0+a\,t\]\[v^2=v_0^2+2a\,(x-x_0)\]</div>
+<div class="card"><h4>Tiro vertical (eje y hacia arriba)</h4>\[y(t)=y_0+v_0t-\tfrac12 g t^2\]\[v(t)=v_0-g\,t\]</div>
+<div class="card"><h4>Altura máxima</h4>\[t_s=\frac{v_0}{g}\qquad y_{max}=y_0+\frac{v_0^2}{2g}\]</div>
+<div class="card"><h4>Frenado hasta detenerse</h4>\[t_d=\frac{v_0}{|a|}\qquad d=\frac{v_0^2}{2|a|}\]</div>
+<div class="card"><h4>Encuentro</h4>\[x_1(t_e)=x_2(t_e)\]Mismo origen y mismo eje para los dos.</div>
+<div class="card"><h4>Velocidad media en MRUV</h4>\[v_m=\frac{v_0+v}{2}\qquad \Delta x=v_m\,t\]</div>
+<div class="card"><h4>Unidades</h4>\[1\ \tfrac{\text{km}}{\text{h}}=\tfrac{1}{3{,}6}\ \tfrac{\text{m}}{\text{s}}\]\(180\) km/h \(= 50\) m/s · \(1\) kgf \(\approx 10\) N</div>
+</div>
+<h2>Dinámica</h2>
+<div class="grid">
+<div class="card"><h4>2ª ley, por eje</h4>\[\sum F_x=m\,a_x\qquad \sum F_y=m\,a_y\]</div>
+<div class="card"><h4>Peso</h4>\[P=m\,g\]Siempre vertical, hacia abajo.</div>
+<div class="card"><h4>Plano inclinado \(\alpha\)</h4>\[P_\parallel=m g\sin\alpha\qquad P_\perp=m g\cos\alpha\]\[N=m g\cos\alpha\ \text{(sin otras fuerzas ⊥)}\]</div>
+<div class="card"><h4>Sistema unido por sogas (liso)</h4>\[a=\frac{\sum F_{\text{a favor}}-\sum F_{\text{en contra}}}{\sum m}\]</div>
+<div class="card"><h4>Balanza en ascensor</h4>\[N=m\,(g+a)\]\(a>0\) si la aceleración apunta hacia arriba.</div>
+<div class="card"><h4>Fuerza con ángulo \(\theta\)</h4>\[F_x=F\cos\theta\qquad F_y=F\sin\theta\]</div>
+<div class="card"><h4>Equilibrio</h4>\[\sum \vec F=0\ \Rightarrow\ \text{reposo o MRU}\]</div>
+<div class="card"><h4>Atwood (dos colgantes)</h4>\[a=\frac{(M-m)\,g}{M+m}\qquad T=\frac{2Mm\,g}{M+m}\]</div>
+</div>
+<h2>Trabajo y energía</h2>
+<div class="grid">
+<div class="card"><h4>Trabajo de una fuerza</h4>\[W_F=F\,d\cos\theta\]\(\theta\) entre la fuerza y el desplazamiento.</div>
+<div class="card"><h4>Energía cinética</h4>\[E_c=\tfrac12 m v^2\]</div>
+<div class="card"><h4>Teorema trabajo-energía</h4>\[W_{total}=\Delta E_c=\tfrac12 m v_f^2-\tfrac12 m v_0^2\]</div>
+<div class="card"><h4>Trabajo del peso</h4>\[W_P=\pm\,m g\,h\]\(+\) si baja, \(-\) si sube (\(h\) = desnivel vertical).</div>
+<div class="card"><h4>Energía potencial</h4>\[E_p=m g h\qquad \Delta E_p=-W_P\]</div>
+<div class="card"><h4>Sistema con soga</h4>\[\sum W_{ext}=\tfrac12\Big(\sum m\Big)v^2\]Los trabajos de la tensión se cancelan.</div>
+</div>
+<h2>Trigonometría que vas a usar</h2>
+<div class="scroll"><table><thead><tr><th>Ángulo</th><th>sen</th><th>cos</th></tr></thead><tbody>
+<tr><td>0°</td><td>0</td><td>1</td></tr><tr><td>30°</td><td>0,5</td><td>0,866</td></tr><tr><td>45°</td><td>0,707</td><td>0,707</td></tr><tr><td>60°</td><td>0,866</td><td>0,5</td></tr><tr><td>90°</td><td>1</td><td>0</td></tr><tr><td>120°</td><td>0,866</td><td>−0,5</td></tr><tr><td>180°</td><td>0</td><td>−1</td></tr>
+</tbody></table></div>
+<div class="box"><b>Cuadrática</b> (aparece en encuentros y en "cuándo llega al suelo"): \(a t^2+b t+c=0 \Rightarrow t=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}\). Quedate con la raíz positiva que tenga sentido físico.</div>
+
+<button class="done" data-id="formulario">Marcar como entendido</button>
+<div class="pn"><a href="../examen/">← Cómo es el examen</a><a href="../cinematica/conceptos/">Conceptos base →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

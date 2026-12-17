@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13/12/2024 · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../">Exámenes resueltos</a></h5>
+<a href="../2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="./" data-id="ex-2024-12" class="on" aria-current="page"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="ex-2024-12" data-g="Exámenes resueltos" data-t="13/12/2024">
+<div class="crumb">Exámenes resueltos › 13/12/2024</div>
+<h1>Examen del 13/12/2024</h1>
+<p class="lead">Este tiene la resolución oficial en el campus. Acá va condensada, con la idea clave de cada problema.</p>
+<h2>1 · Balcón a 6 m, cruce a 21 m</h2>
+<p>Piedra hacia arriba a 20 m/s desde 6 m; pelota soltada desde el techo; se cruzan a 21 m con la piedra subiendo.</p>
+<details><summary>Resolución</summary><div>
+<p>a) \(y_{max} = 6 + 400/20 =\) <span class="res">26 m</span>. b) \(21 = 6 + 20t - 5t^2\Rightarrow t = 1\) s (la otra raíz, 3 s, es bajando). Pelota: \(21 = H - 5\Rightarrow H =\) <span class="res">26 m</span>.</p>
+<p>Tema II (8 m, 30 m/s, cruce a 33 m): \(y_{max} = 53\) m; \(t = 1\) s, techo a 38 m.</p></div></details>
+<h2>2 · Moto y auto que se acercan</h2>
+<p>Moto a 20 m/s y auto a 10 m/s, uno hacia el otro, a 90 m. La moto frena a 2 m/s² y el auto acelera a 2 m/s².</p>
+<details><summary>Resolución</summary><div>
+<p>Origen en la moto. \(x_M = 20t - t^2\); \(x_A = 90 - 10t - t^2\) (el auto va hacia la izquierda y gana rapidez: \(v\) y \(a\) negativas).</p>
+<p>a) Frenado de la moto: <span class="res">100 m</span>. b) \(20t - t^2 = 90 - 10t - t^2\Rightarrow t = 3\) s, \(x_M = 51\) m: la moto recorrió <span class="res">51 m</span>.</p></div></details>
+<h2>3 · Montacargas, plano y F</h2>
+<details><summary>Resolución (F = 914 N, balanza 64 N)</summary><div>
+<p>Igual que dic-2025: \(a = (914 + 250 - 500 - 64)/100 =\) <span class="res">6 m/s²</span>; \(m_C = 64/16 =\) <span class="res">4 kg</span>. Tema II (795 N, 45 N): 5 m/s² y 3 kg.</p></div></details>
+<h2>4 · Bloque en plano y colgante, con fuerzas verticales</h2>
+<p>m = 4 kg en un plano de 30° unida a M = 6 kg que cuelga. F₁ = 40 N vertical hacia abajo sobre m y F₂ = 80 N vertical hacia abajo sobre M.</p>
+<svg class="fig" data-fig="plano-colgante-F" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+\[\begin{aligned}(m):&\ T - mg\sin30^\circ - F_1\sin30^\circ = m a\\ (M):&\ Mg + F_2 - T = M a\\ \text{sumando}:&\ a = \frac{60 + 80 - 20 - 20}{10} = \textbf{10 m/s}^2\end{aligned}\]
+<p>Velocidad tras 5 m: \(v = \sqrt{2\cdot10\cdot5} =\) <span class="res">10 m/s</span>. Tema II (2 kg, 8 kg, 60 N, 120 N, 2 m): \(a = 16\) m/s², \(v = 8\) m/s.</p></div></details>
+<h2>5 · Mesa, colgante y se corta la soga</h2>
+<p>Dos masas de 10 kg: una en una mesa lisa con F = 180 N horizontal tirando hacia afuera, otra colgando con m debajo. Equilibrio, luego se corta la soga de m.</p>
+<svg class="fig" data-fig="mesa-colgante-F" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+<p>a) \(F = (M + m)g\Rightarrow m = 18 - 10 =\) <span class="res">8 kg</span>.</p>
+<p>b) Sistema: \(F\,d - Mg\,d = \tfrac12(2M)v^2\Rightarrow d = \dfrac{10\cdot100}{80} = 12{,}5\) m. \(W_F = 180\cdot12{,}5 =\) <span class="res">2250 J</span>. Tema II (140 N): m = 4 kg, d = 25 m, W = 3500 J.</p></div></details>
+
+<button class="done" data-id="ex-2024-12">Marcar como entendido</button>
+<div class="pn"><a href="../repaso/">← Repaso general</a><a href="../autoevaluaciones/">Autoevaluaciones →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

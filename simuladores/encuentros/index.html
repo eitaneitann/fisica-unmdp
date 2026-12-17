@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encuentro horizontal · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../">Simuladores</a></h5>
+<a href="../graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="./" data-id="sim-horizontal" class="on" aria-current="page"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="sim-horizontal" data-g="Simuladores" data-t="Encuentro horizontal">
+<div class="crumb">Simuladores › Encuentro horizontal</div>
+<h1>Simulador: encuentro de dos vehículos</h1>
+<p class="lead">Mismo eje para los dos. Si tilda "frenan hasta detenerse", un vehículo que frena se queda quieto al llegar a v = 0 (como en la realidad).</p>
+<div class="ctl">
+<label>Cargar <select id="hpre"><option value="0">Dic 2025 · Tema I</option><option value="1">Dic 2024</option><option value="2">Autoevaluación (auto frena, moto arranca)</option><option value="3">Guía ej. 5 (moto alcanza auto)</option><option value="4">Repaso cinemática ej. 7</option></select></label>
+<label>x₀ A (m) <input type="number" id="hxA"></label><label>v₀ A (m/s) <input type="number" id="hvA"></label><label>a A (m/s²) <input type="number" id="haA" step="0.1"></label>
+<label>x₀ B (m) <input type="number" id="hxB"></label><label>v₀ B (m/s) <input type="number" id="hvB"></label><label>a B (m/s²) <input type="number" id="haB" step="0.1"></label>
+<label style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" id="hstop" checked style="width:22px;height:22px"> frenan hasta detenerse</label>
+<button class="btn" id="hplay">Reproducir</button>
+</div>
+<label class="small">Tiempo <input type="range" id="ht" min="0" max="10" step="0.01" value="0"></label>
+<canvas id="hC" height="400"></canvas>
+<div class="out" id="hout"></div>
+
+<button class="done" data-id="sim-horizontal">Marcar como entendido</button>
+<div class="pn"><a href="../tiro-vertical/">← Tiro vertical y encuentro</a><a href="../sistemas/">Sistemas de masas →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

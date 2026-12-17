@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19/12/2025 · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../">Exámenes resueltos</a></h5>
+<a href="./" data-id="ex-2025-12" class="on" aria-current="page"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="ex-2025-12" data-g="Exámenes resueltos" data-t="19/12/2025">
+<div class="crumb">Exámenes resueltos › 19/12/2025</div>
+<h1>Examen del 19/12/2025</h1>
+<p class="lead">Es el examen más parecido a lo que te puede tocar en diciembre. También fue el repaso de la clase del 28/11. Probá cada problema antes de abrir la resolución.</p>
+
+<h2>1 · Piedra desde el balcón y pelota desde el techo</h2>
+<p>Tema I: balcón a 16 m, piedra hacia arriba a 20 m/s; al mismo tiempo se suelta una pelota desde el techo a 36 m. Piden a) altura máxima de la piedra y b) altura del cruce, ambas desde el suelo.</p>
+<svg class="fig" data-fig="edificio" viewBox="0 0 320 210"></svg>
+<details><summary>Resolución</summary><div>
+<p>Eje y hacia arriba, origen en el suelo, \(g = 10\) m/s².</p>
+\[\begin{aligned}\text{piedra: } y_1&=16+20t-5t^2 & v_1&=20-10t\\ \text{pelota: } y_2&=36-5t^2 & v_2&=-10t\end{aligned}\]
+<p>a) Altura máxima: \(v_1=0\Rightarrow t=2\) s. \(y_1(2)=16+40-20=\) <span class="res">36 m</span>.</p>
+<p>b) Cruce: \(y_1=y_2\Rightarrow 16+20t=36\Rightarrow t=1\) s (los \(-5t^2\) se cancelan). \(y=36-5=\) <span class="res">31 m</span>. La piedra todavía sube (\(v_1 = 10\) m/s).</p>
+<p><b>Tema II</b> (18 m, 30 m/s, techo a 48 m): \(y_{max} = 18 + 900/20 =\) <span class="res">63 m</span>; cruce a \(t = 30/30 = 1\) s, \(y =\) <span class="res">43 m</span>.</p>
+</div></details>
+
+<h2>2 · Moto que frena y auto que arranca</h2>
+<p>Tema I: la moto va a 20 m/s y frena a 2 m/s²; el auto, detenido adelante, acelera hacia la moto. Se encuentran cuando la moto recorrió 75 m y el auto va a 24 m/s. Piden a) distancia de frenado de la moto y b) distancia inicial entre ellos.</p>
+<svg class="fig" data-fig="motoauto" viewBox="0 0 320 150"></svg>
+<details><summary>Resolución</summary><div>
+<p>Origen en la moto, eje hacia el auto. \(x_M = 20t - t^2\), \(v_M = 20 - 2t\).</p>
+<p>a) Se detiene cuando \(v_M = 0\): \(t = 10\) s. \(x_M(10) = 200 - 100 =\) <span class="res">100 m</span> (o \(v_0^2/2a = 400/4\)).</p>
+<p>b) Tiempo del encuentro: \(75 = 20t - t^2\Rightarrow t^2 - 20t + 75 = 0\Rightarrow t = 5\) s o \(t = 15\) s. La de 15 s se descarta porque la moto se detiene a los 10 s.</p>
+<p>Auto desde el reposo: \(v_A = a_A t\Rightarrow 24 = a_A\cdot5\Rightarrow a_A = 4{,}8\) m/s². Recorrió \(\tfrac12\cdot4{,}8\cdot5^2 = 60\) m.</p>
+<p>Distancia inicial: \(75 + 60 =\) <span class="res">135 m</span>.</p>
+<p><b>Tema II</b> (24 m/s, 4 m/s², 70 m, auto a 24 m/s): frenado \(576/8 =\) <span class="res">72 m</span>. \(70 = 24t - 2t^2\Rightarrow t = 5\) s (7 s se descarta, se detiene a los 6 s). \(a_A = 4{,}8\) m/s², recorre 60 m. Distancia inicial <span class="res">130 m</span>.</p>
+</div></details>
+
+<h2>3 · Montacargas con balanza, plano y fuerza</h2>
+<p>Tema I: montacargas de 50 kg (sin la caja) unido por una soga, que pasa por una polea, a un bloque de 50 kg en un plano liso de 30°. Sobre el bloque actúa F = 546 N paralela al plano, hacia abajo. La balanza bajo la caja marca 96 N. Piden a) aceleración y b) masa de la caja.</p>
+<svg class="fig" data-fig="montacargas-plano" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+<p>El bloque baja por el plano y el montacargas sube. Tres DCA: bloque (1), montacargas (M) y caja (C).</p>
+\[\begin{aligned}(1):&\ F + P_1\sin30^\circ - T = m_1 a\\ (M):&\ T - P_M - N = m_M a\\ (C):&\ N - P_C = m_C a\end{aligned}\]
+<p>La caja empuja el piso con \(N\) hacia abajo (acción y reacción con la normal sobre la caja).</p>
+<p>a) Sumando (1) y (M), \(T\) se cancela:</p>
+\[F + m_1 g\sin30^\circ - m_M g - N = (m_1+m_M)\,a\]
+\[546 + 250 - 500 - 96 = 100\,a\ \Rightarrow\ a = \textbf{2 m/s}^2\]
+<p>b) De (C): \(m_C = \dfrac{N}{g+a} = \dfrac{96}{12} =\) <span class="res">8 kg</span>.</p>
+<p>Verificación: \(T = 500 + 96 + 50\cdot2 = 696\) N; en (1): \(546 + 250 - 696 = 100 = 50\cdot2\). ✓</p>
+<p><b>Tema II</b> (F = 667 N, balanza 117 N): \(a = 300/100 =\) <span class="res">3 m/s²</span>, \(m_C = 117/13 =\) <span class="res">9 kg</span>.</p>
+</div></details>
+
+<h2>4 · Dos masas en el mismo plano con polea</h2>
+<p>Tema I: M = 8 kg y m = 2 kg en un plano liso de 30°. La soga va de M a una polea en lo alto del plano y vuelve hasta m: si M baja, m sube. Sobre M actúa una fuerza de 68 N paralela al plano, hacia abajo. Piden a) aceleración y b) velocidad tras recorrer 10 m desde el reposo.</p>
+<svg class="fig" data-fig="plano-lazo" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+\[\begin{aligned}(M):&\ F + Mg\sin30^\circ - T = M a\\ (m):&\ T - mg\sin30^\circ = m a\\ \text{sumando}:&\ F + (M-m)\,g\sin30^\circ = (M+m)\,a\end{aligned}\]
+<p>a) \(68 + 6\cdot10\cdot0{,}5 = 10a\Rightarrow 98 = 10a\Rightarrow a =\) <span class="res">9,8 m/s²</span>.</p>
+<p>b) \(v^2 = 2ad = 2\cdot9{,}8\cdot10 = 196\Rightarrow v =\) <span class="res">14 m/s</span>.</p>
+<p>Con el teorema: \((F + Mg\sin30^\circ - mg\sin30^\circ)\,d = \tfrac12(M+m)v^2\Rightarrow 980 = 5v^2\), mismo resultado.</p>
+<p>Tensión (por si la piden): \(T = m(a + g\sin30^\circ) = 2\cdot14{,}8 = 29{,}6\) N.</p>
+<p><b>Tema II</b> (F = 42 N): \(a = 72/10 =\) <span class="res">7,2 m/s²</span>, \(v = \sqrt{144} =\) <span class="res">12 m/s</span>.</p>
+</div></details>
+
+<h2>5 · Polea del techo, se corta la soga</h2>
+<p>Tema I: dos masas iguales M = 50 kg cuelgan de una polea del techo. De una cuelga, con otra soga, una masa m; de la otra se tira hacia abajo con F = 60 N. El sistema está en equilibrio. Piden a) m y b) después de cortar la soga de m, el trabajo de F hasta que las masas llegan a 12 m/s.</p>
+<svg class="fig" data-fig="polea-techo" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+<p>a) Equilibrio. Lado de F: \(T = Mg + F\). Lado de m: \(T = Mg + T_2\) y \(T_2 = mg\). Igualando: \(F = mg\Rightarrow m = 60/10 =\) <span class="res">6 kg</span>.</p>
+<p>b) Teorema trabajo-energía para el sistema. Los trabajos de la tensión se cancelan y también los de los pesos (uno baja \(d\), el otro sube \(d\)):</p>
+\[W_F + Mgd - Mgd = \tfrac12(2M)v^2\ \Rightarrow\ W_F = \tfrac12\cdot100\cdot12^2 = \textbf{7200 J}\]
+<p>Alternativa: \(a = F/2M = 0{,}6\) m/s², \(d = v^2/2a = 120\) m, \(W_F = 60\cdot120 = 7200\) J.</p>
+<p><b>Tema II</b> (F = 40 N, 14 m/s): \(m =\) <span class="res">4 kg</span>; \(W_F = 50\cdot196 =\) <span class="res">9800 J</span>.</p>
+</div></details>
+
+<button class="done" data-id="ex-2025-12">Marcar como entendido</button>
+<div class="pn"><a href="../../simuladores/trabajo/">← Trabajo y energía</a><a href="../2026-02-13/">13/02/2026 →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

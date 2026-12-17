@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teorema trabajo-energía · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../">Trabajo y energía</a></h5>
+<a href="../trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="./" data-id="en-tte" class="on" aria-current="page"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="en-tte" data-g="Trabajo y energía" data-t="Teorema trabajo-energía">
+<div class="crumb">Trabajo y energía › Teorema</div>
+<h1>Teorema del trabajo y la energía</h1>
+<p class="lead">El trabajo de todas las fuerzas que actúan sobre un cuerpo es igual a cuánto cambia su energía cinética.</p>
+<div class="f">\[W_{total} = \Delta E_c = \tfrac12 m v_f^2 - \tfrac12 m v_0^2\]</div>
+<h3>De dónde sale</h3>
+<p>Con resultante constante, \(W = R\,d = m a d\). En el MRUV \(a d = \tfrac12(v^2 - v_0^2)\). Multiplicando por \(m\): \(W = \tfrac12 m v^2 - \tfrac12 m v_0^2\). Es la ecuación sin tiempo, multiplicada por la masa.</p>
+<h2>Método</h2>
+<ol class="steps">
+<li>DCA de cada cuerpo.</li>
+<li>Dibujá el vector desplazamiento: el ángulo de cada fuerza con él define el signo.</li>
+<li>Calculá el trabajo de cada fuerza y sumalos.</li>
+<li>Igualá a \(\Delta E_c\) y despejá.</li>
+</ol>
+<h2>Sistemas unidos por una soga</h2>
+<p>Si planteás el teorema para cada cuerpo y sumás, los trabajos de la tensión se cancelan (\(+Td\) en uno, \(-Td\) en el otro). Todos tienen la misma rapidez:</p>
+<div class="f">\[\sum W_{\text{externas}} = \tfrac12\Big(\sum m\Big)v_f^2 - \tfrac12\Big(\sum m\Big)v_0^2\]</div>
+<div class="box"><b>Ejemplo (dic-2025, ej. 5):</b> dos masas de 50 kg en una polea; al cortar la soga, \(F = 60\) N tira de un lado. Los pesos se cancelan (uno baja \(d\) y el otro sube \(d\)). Entonces \(W_F = \tfrac12(100)(12^2) = 7200\) J. Ni siquiera hace falta saber \(d\) (que es 120 m).</div>
+<h2>Varias cajas con la misma velocidad</h2>
+<p>Si una persona levanta dos cajas atadas, ambas tienen la misma \(v\). La \(\Delta E_c\) total se reparte <b>en proporción a las masas</b>. Ejemplo (feb-2026): \(W_F = 600\) J con \(F = 75\) N, entonces \(h = 8\) m. \(\Delta E_c = 600 - 60\cdot8 = 120\) J: 80 J para la de 4 kg y 40 J para la de 2 kg.</p>
+<h2>Teorema o cinemática: dan lo mismo</h2>
+<p>Siempre podés verificar: sacás \(a\) con Newton y usás \(v^2 = v_0^2 + 2ad\). Las resoluciones oficiales muestran las dos maneras ("alternativa de resolución").</p>
+<details><summary>Guía TE, ej. 14: 50 kg que bajan 16 m por un plano de 30° partiendo a 10 m/s</summary><div>
+<p>\(W_P = 500\cdot16\cdot0{,}5 = 4000\) J, \(W_N = 0\). \(E_{c0} = \tfrac12\cdot50\cdot100 = 2500\) J. \(E_{cf} = 2500 + 4000 = 6500\) J.</p></div></details>
+
+<button class="done" data-id="en-tte">Marcar como entendido</button>
+<div class="pn"><a href="../trabajo/">← Trabajo de una fuerza</a><a href="../potencial/">Energía potencial →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

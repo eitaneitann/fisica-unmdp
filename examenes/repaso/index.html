@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repaso general · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../">Exámenes resueltos</a></h5>
+<a href="../2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="./" data-id="ex-repaso" class="on" aria-current="page"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="ex-repaso" data-g="Exámenes resueltos" data-t="Repaso general">
+<div class="crumb">Exámenes resueltos › Repaso general</div>
+<h1>Repaso general (modelo de examen)</h1>
+<p class="lead">El modelo de "examen repaso" de la carpeta de Exámenes Modelo. Varios de sus problemas aparecen también en la autoevaluación del 21/11.</p>
+<h2>1 · Piedra desde el suelo y pelota desde 30 m</h2>
+<p>Piedra hacia arriba a 30 m/s desde el suelo; pelota soltada desde 30 m al mismo tiempo.</p>
+<details><summary>Resolución</summary><div>
+<p>\(y_1 = 30t - 5t^2\), \(y_2 = 30 - 5t^2\). a) \(y_{max} = 900/20 =\) <span class="res">45 m</span>. b) \(30t = 30\Rightarrow t = 1\) s, \(y = 30 - 5 =\) <span class="res">25 m</span>.</p></div></details>
+<h2>2 · Bola soltada y bloque empujado en un plano</h2>
+<p>Plano liso de 10 m a 30°; bola de 2 kg que se suelta arriba; bloque de 2 kg abajo empujado con 40 N paralela al plano.</p>
+<details><summary>Resolución</summary><div>
+<p>a) \(10 = 2{,}5t^2\Rightarrow t =\) <span class="res">2 s</span>. Bloque: \(40 - 10 = 2a\Rightarrow a = 15\) m/s².</p>
+<p>b) \(10 - 2{,}5t^2 = 7{,}5t^2\Rightarrow t = 1\) s, a <span class="res">7,5 m del pie del plano</span>.</p></div></details>
+<h2>3 · Cajas en contacto en un plano</h2>
+<p>Una persona empuja hacia arriba por un plano liso de 30° una caja de 10 kg, que a su vez empuja a otra de 4 kg con 40 N.</p>
+<svg class="fig" data-fig="cajas-plano" viewBox="0 0 320 190"></svg>
+<details><summary>Resolución</summary><div>
+<p>Caja chica: \(40 - 4\cdot10\cdot0{,}5 = 4a\Rightarrow a =\) <span class="res">5 m/s²</span>.</p>
+<p>Las dos juntas: \(F - 14\cdot10\cdot0{,}5 = 14\cdot5\Rightarrow F =\) <span class="res">140 N</span> (suponiendo F paralela al plano).</p>
+<p>Con 60 N de contacto (autoevaluación, ej. 9): \(a = 10\) m/s², \(F = 210\) N.</p></div></details>
+<h2>4 · Persona que levanta dos cajas</h2>
+<p>4 kg y 2 kg, F = 80 N, trabajo de 600 J.</p>
+<details><summary>Resolución</summary><div>
+<p>\(h = 600/80 =\) <span class="res">7,5 m</span>. \(\Delta E_c = 600 - 60\cdot7{,}5 = 150\) J: <span class="res">100 J</span> (4 kg) y <span class="res">50 J</span> (2 kg).</p></div></details>
+<h2>5 · Montacargas y dos masas en un plano</h2>
+<p>Montacargas de 45 kg (con la balanza) y caja m₁, unido a m₂ y m₃ de 100 kg cada una, atadas entre sí, sobre un plano liso de 30°. Al soltar, la balanza marca 60 N. Piden m₁ y la tensión entre m₂ y m₃.</p>
+<svg class="fig" data-fig="montacargas-plano2" viewBox="0 0 320 200"></svg>
+<details><summary>Resolución</summary><div>
+<p>Componente del peso de las masas en el plano: \(200\cdot10\cdot0{,}5 = 1000\) N. Es mayor que el peso del montacargas con la caja, así que las masas bajan y el montacargas sube.</p>
+<p>Sistema: \(1000 - (45 + m_1)\,10 = (245 + m_1)\,a\). Caja: \(N = m_1(g + a)\).</p>
+\[g + a = \frac{3000}{245 + m_1}\ \Rightarrow\ 60 = \frac{3000\,m_1}{245+m_1}\ \Rightarrow\ m_1 = \textbf{5 kg}\]
+<p>\(a = (1000 - 500)/250 = 2\) m/s². m₃ es la de más abajo: \(m_3 g\sin30^\circ - T_{23} = m_3 a\Rightarrow T_{23} = 100\,(5 - 2) =\) <span class="res">300 N</span>.</p>
+<p>Con los datos de la autoevaluación (ej. 11: 40 kg, 75 kg cada una, 112,5 N) da \(m_1 = 10\) kg y \(T = 281{,}25\) N, igual que las respuestas del campus.</p></div></details>
+
+<button class="done" data-id="ex-repaso">Marcar como entendido</button>
+<div class="pn"><a href="../2026-02-13/">← 13/02/2026</a><a href="../2024-12-13/">13/12/2024 →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

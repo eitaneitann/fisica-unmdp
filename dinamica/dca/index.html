@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método del DCA · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../../cinematica/">Cinemática</a></h5>
+<a href="../../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../">Dinámica</a></h5>
+<a href="../leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="./" data-id="dyn-dca" class="on" aria-current="page"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="dyn-dca" data-g="Dinámica" data-t="Método del DCA">
+<div class="crumb">Dinámica › Diagrama de cuerpo aislado</div>
+<h1>El método del DCA</h1>
+<p class="lead">El diagrama de cuerpo aislado es el corazón de los problemas 3, 4 y 5. Si lo hacés bien, el resto es álgebra.</p>
+<ol class="steps">
+<li><b>Aislá cada cuerpo.</b> Un diagrama por cuerpo. Dibujá solo las fuerzas que actúan <b>sobre</b> él.</li>
+<li><b>Elegí ejes para cada uno.</b> El eje \(x\) en la dirección del movimiento (en un plano, paralelo al plano) y el \(y\) perpendicular.</li>
+<li><b>Sentido positivo coherente.</b> Elegí hacia dónde va a moverse el sistema y usá ese sentido como positivo en todos los cuerpos, siguiendo la soga.</li>
+<li><b>Planteá la 2ª ley por eje.</b> \(\sum F_x = m a\) en la dirección del movimiento y \(\sum F_y = 0\) en la perpendicular.</li>
+<li><b>Justificá las igualdades.</b> Misma \(T\) en toda la soga (sin masa) y misma \(a\) para todos (soga inextensible).</li>
+<li><b>Sumá las ecuaciones miembro a miembro.</b> Las tensiones se cancelan y queda la aceleración del sistema.</li>
+<li><b>Volvé a una ecuación</b> para sacar la tensión o la normal que pidan.</li>
+</ol>
+<div class="key"><b>Atajo para sistemas lisos:</b> \(a = \dfrac{\text{fuerzas que empujan en el sentido del movimiento} - \text{las que se oponen}}{\text{masa total}}\). Las tensiones internas no cuentan. Si te da negativa, el sistema se mueve al revés de lo que supusiste (sin rozamiento, solo cambia el signo).</div>
+<h2>Ejemplo completo</h2>
+<p>Un bloque de 8 kg sobre una mesa lisa unido por una soga a otro de 2 kg que cuelga (autoevaluación, ej. 3, sin la fuerza).</p>
+<svg class="fig" data-fig="mesa-colgante" viewBox="0 0 320 200" role="img" aria-label="Bloque sobre mesa unido a bloque colgante"></svg>
+\[\begin{aligned}\text{(M)}:&\ T = M a\\ \text{(m)}:&\ m g - T = m a\\ \text{sumando}:&\ m g = (M+m)\,a\ \Rightarrow\ a=\frac{20}{10}=2\ \text{m/s}^2\\ &T = 8\cdot 2 = 16\ \text{N}\end{aligned}\]
+<p>Fijate: \(T = 16\) N es <b>menor</b> que el peso del colgante (20 N). Si fueran iguales, el colgante no aceleraría.</p>
+<h2>Pares de acción y reacción en los DCA</h2>
+<p>Cuando una caja apoya sobre el piso de un montacargas, la caja recibe \(N\) hacia arriba y el piso recibe \(N'\) hacia abajo, con \(|N| = |N'|\). \(N\) va en el DCA de la caja y \(N'\) en el del montacargas. Las resoluciones oficiales lo escriben así: "\(|N_{C-M}| = |N_{M-C}|\) por ser pares de acción y reacción".</p>
+
+<button class="done" data-id="dyn-dca">Marcar como entendido</button>
+<div class="pn"><a href="../leyes-de-newton/">← Leyes de Newton</a><a href="../plano-inclinado/">Plano inclinado →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

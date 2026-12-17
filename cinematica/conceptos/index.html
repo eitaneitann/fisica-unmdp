@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conceptos base · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../">Cinemática</a></h5>
+<a href="./" data-id="cin-intro" class="on" aria-current="page"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="cin-intro" data-g="Cinemática" data-t="Conceptos base">
+<div class="crumb">Cinemática › Conceptos base</div>
+<h1>Conceptos base de cinemática</h1>
+<p class="lead">La cinemática describe cómo se mueve algo sin preguntarse por qué. Todo arranca con un sistema de referencia: sin él, los signos no significan nada.</p>
+<h2>Sistema de referencia</h2>
+<p>Elegís un <b>origen</b> (el punto donde \(x = 0\)), un <b>eje</b> (la recta del movimiento) y un <b>sentido positivo</b>. A partir de ahí, toda posición, velocidad y aceleración es un número con signo.</p>
+<div class="key">Regla de oro: en un problema con dos móviles, <b>los dos usan el mismo origen y el mismo eje</b>. Si no, no podés igualar posiciones.</div>
+<h2>Las magnitudes</h2>
+<div class="scroll"><table><thead><tr><th>Magnitud</th><th>Qué es</th><th>Unidad</th></tr></thead><tbody>
+<tr><td>Posición \(x\)</td><td>Dónde está, medido desde el origen.</td><td>m</td></tr>
+<tr><td>Desplazamiento \(\Delta x = x - x_0\)</td><td>Cuánto cambió la posición. Puede ser negativo.</td><td>m</td></tr>
+<tr><td>Distancia recorrida</td><td>Lo que marcaría un cuentakilómetros. Si el móvil vuelve, es mayor que \(|\Delta x|\).</td><td>m</td></tr>
+<tr><td>Velocidad \(v\)</td><td>Ritmo de cambio de la posición. Su signo dice hacia dónde va.</td><td>m/s</td></tr>
+<tr><td>Rapidez</td><td>El módulo de la velocidad (sin signo).</td><td>m/s</td></tr>
+<tr><td>Aceleración \(a\)</td><td>Ritmo de cambio de la velocidad.</td><td>m/s²</td></tr>
+</tbody></table></div>
+<h2>¿Acelera o frena? Depende de los signos juntos</h2>
+<p>Una aceleración negativa <b>no</b> significa "frenar". Lo que importa es si \(v\) y \(a\) tienen el mismo signo:</p>
+<div class="grid">
+<div class="card"><h4>Mismo signo</h4>La rapidez <b>aumenta</b>. Ejemplo: \(v=-10\), \(a=-2\): va hacia la izquierda cada vez más rápido.</div>
+<div class="card"><h4>Signos opuestos</h4>La rapidez <b>disminuye</b> (frena). Ejemplo: \(v=+20\), \(a=-2\): va a la derecha frenando.</div>
+</div>
+<h2>Lo que dicen los gráficos</h2>
+<ul>
+<li>En el gráfico <b>x–t</b>, la <b>pendiente</b> es la velocidad.</li>
+<li>En el gráfico <b>v–t</b>, la <b>pendiente</b> es la aceleración y el <b>área</b> bajo la curva es el desplazamiento.</li>
+<li>En el gráfico <b>a–t</b> de un MRUV ves una recta horizontal.</li>
+</ul>
+<p>Probalo moviendo los controles en el <a href="../../simuladores/graficos/">simulador de gráficos</a>.</p>
+<div class="box"><b>Pasar km/h a m/s:</b> dividí por 3,6. \(180\ \text{km/h} = 180/3{,}6 = 50\ \text{m/s}\); \(43{,}2\ \text{km/h} = 12\ \text{m/s}\).</div>
+
+<button class="done" data-id="cin-intro">Marcar como entendido</button>
+<div class="pn"><a href="../../formulario/">← Formulario</a><a href="../mru/">MRU →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

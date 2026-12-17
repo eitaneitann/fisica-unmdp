@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRUV · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../">Cinemática</a></h5>
+<a href="../conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="./" data-id="cin-mruv" class="on" aria-current="page"><span>MRUV</span><span class="ck"></span></a>
+<a href="../tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="cin-mruv" data-g="Cinemática" data-t="MRUV">
+<div class="crumb">Cinemática › MRUV</div>
+<h1>Movimiento rectilíneo uniformemente variado</h1>
+<p class="lead">La aceleración es constante: la velocidad cambia lo mismo en cada segundo. Es el movimiento de casi todos los problemas del examen.</p>
+<div class="f">\[x(t)=x_0+v_0\,t+\tfrac12\,a\,t^2\qquad v(t)=v_0+a\,t\]</div>
+<h3>Cómo funciona cada término</h3>
+<ul>
+<li>\(x_0\): de dónde parte.</li>
+<li>\(v_0\,t\): lo que avanzaría si siguiera con su velocidad inicial.</li>
+<li>\(\tfrac12 a t^2\): la corrección por acelerar o frenar. Crece con el cuadrado del tiempo, por eso el gráfico x–t es una parábola.</li>
+</ul>
+<h3>La ecuación sin tiempo</h3>
+<p>Si no te dan ni te piden el tiempo, combiná las dos anteriores:</p>
+<div class="f">\[v^2=v_0^2+2\,a\,(x-x_0)\]</div>
+<p>Sale de despejar \(t=(v-v_0)/a\) y reemplazarlo en \(x(t)\). Es la misma cuenta que usa el módulo para demostrar el teorema trabajo-energía.</p>
+<h3>Frenar hasta detenerse</h3>
+<p>Cuando algo frena, se detiene cuando \(v=0\):</p>
+<div class="f">\[0=v_0-|a|\,t_d\Rightarrow t_d=\frac{v_0}{|a|}\qquad d=\frac{v_0^2}{2|a|}\]</div>
+<div class="key">Las ecuaciones del MRUV solo valen <b>hasta</b> \(t_d\). Después el vehículo queda quieto: no vuelve marcha atrás. Este detalle aparece en los problemas de moto y auto.</div>
+<h3>Ejemplos de la guía</h3>
+<details><summary>Ej. 1: auto a 180 km/h que frena en 10 s</summary><div>
+<p>\(v_0 = 50\) m/s, \(v=0\), \(t=10\) s. Con la velocidad media: \(d = \frac{50+0}{2}\cdot 10 = 250\) m.</p></div></details>
+<details><summary>Ej. 2: tren a 20 m/s que frena a −2 m/s²</summary><div>
+<p>\(t_d = 20/2 = 10\) s; \(d = 20^2/(2\cdot 2) = 100\) m.</p></div></details>
+<details><summary>Ej. 3: moto de 2 a 10 m/s en 4 s</summary><div>
+<p>\(a = (10-2)/4 = 2\) m/s²; \(\Delta x = 2\cdot4 + \tfrac12\cdot2\cdot16 = 24\) m.</p></div></details>
+<details><summary>Ej. 5: moto que arranca a 3 m/s² y auto que pasa a 9 m/s</summary><div>
+<p>\(x_m = 1{,}5\,t^2\), \(x_a = 9t\). Misma velocidad: \(3t = 9 \Rightarrow t = 3\) s. Alcance: \(1{,}5t^2 = 9t \Rightarrow t = 6\) s, en \(x = 54\) m.</p></div></details>
+
+<button class="done" data-id="cin-mruv">Marcar como entendido</button>
+<div class="pn"><a href="../mru/">← MRU</a><a href="../tiro-vertical/">Tiro vertical y caída libre →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Física Básica para mañana</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="./"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="./" data-id="inicio" class="on" aria-current="page"><span>Inicio</span><span class="ck"></span></a>
+<a href="plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="cinematica/">Cinemática</a></h5>
+<a href="cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="dinamica/">Dinámica</a></h5>
+<a href="dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="energia/">Trabajo y energía</a></h5>
+<a href="energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="simuladores/">Simuladores</a></h5>
+<a href="simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="examenes/">Exámenes resueltos</a></h5>
+<a href="examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="practica/">Práctica</a></h5>
+<a href="practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="inicio" data-g="Empezá acá" data-t="Inicio">
+<style>.hero{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center}}
+#heroC{height:340px}.hcap{font-size:14px;color:var(--mut);margin-top:6px}</style>
+<div class="hero">
+ <div>
+  <div class="crumb">Ingreso Ingeniería · Módulo Física Básica</div>
+  <h1>Todo lo que entra mañana, en un solo lugar</h1>
+  <p class="lead">El examen trae 5 problemas: un encuentro vertical, un encuentro horizontal, un montacargas con balanza, masas unidas por sogas y un trabajo-energía. Acá tenés la teoría, las fórmulas explicadas, simuladores y todos los exámenes recientes resueltos.</p>
+  <p><a class="btn" href="plan/" style="display:inline-block;text-decoration:none">Ver el plan para esta noche</a> &nbsp; <a href="examen/">Cómo es el examen</a></p>
+ </div>
+ <div>
+  <canvas id="heroC" height="340" aria-label="Animación: piedra lanzada desde un balcón y pelota soltada desde el techo que se cruzan"></canvas>
+  <div class="hcap">Problema 1 del examen del 19/12/2025: la piedra sale del balcón (16 m) a 20 m/s y la pelota cae desde el techo (36 m). Se cruzan a los 1 s, a 31 m del suelo.</div>
+ </div>
+</div>
+
+<h2>Los 5 problemas que siempre vuelven</h2>
+<p>Revisé los exámenes de dic-2024, dic-2025, feb-2026 y el repaso general. La estructura se repite casi idéntica. Cada tarjeta te lleva a la receta y a los ejercicios resueltos.</p>
+<div class="grid">
+ <div class="card"><span class="tag">Problema 1</span><h4>Encuentro vertical</h4><p>Piedra hacia arriba + pelota que se suelta. Altura máxima y dónde se cruzan.</p><a class="go" href="cinematica/tiro-vertical/">Teoría</a> · <a class="go" href="simuladores/tiro-vertical/">Simulador</a></div>
+ <div class="card"><span class="tag">Problema 2</span><h4>Encuentro horizontal</h4><p>Moto que frena y auto que acelera. Distancia de frenado y distancia inicial.</p><a class="go" href="cinematica/encuentros/">Teoría</a> · <a class="go" href="simuladores/encuentros/">Simulador</a></div>
+ <div class="card"><span class="tag">Problema 3</span><h4>Montacargas con balanza</h4><p>La balanza marca la normal. Aceleración del sistema y masa de la caja.</p><a class="go" href="dinamica/ascensor/">Teoría</a> · <a class="go" href="simuladores/ascensor/">Simulador</a></div>
+ <div class="card"><span class="tag">Problema 4</span><h4>Masas unidas en planos</h4><p>Plano inclinado, poleas, fuerza aplicada. Aceleración, tensiones y velocidad tras recorrer d.</p><a class="go" href="dinamica/sistemas/">Teoría</a> · <a class="go" href="simuladores/sistemas/">Simulador</a></div>
+ <div class="card"><span class="tag">Problema 5</span><h4>Trabajo y energía</h4><p>Polea en equilibrio que se corta, o una persona que levanta cajas. Trabajo y variación de Ec.</p><a class="go" href="energia/teorema/">Teoría</a> · <a class="go" href="simuladores/trabajo/">Simulador</a></div>
+ <div class="card"><span class="tag">Práctica</span><h4>Ejercicios infinitos</h4><p>Un generador con números nuevos cada vez, del mismo tipo que el examen, con verificación y resolución.</p><a class="go" href="practica/generador/">Practicar</a> · <a class="go" href="formulario/">Formulario</a></div>
+</div>
+<div class="key"><b>Dato fijo del examen:</b> siempre dicen "utilicen g = 10 m/s²". Cada problema vale 20 puntos y hay dos temas (I y II) con el mismo enunciado y distintos números.</div>
+
+
+<div class="pn"><span></span><a href="plan/">Plan para esta noche →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="./assets/app.js"></script>
+</body>
+</html>

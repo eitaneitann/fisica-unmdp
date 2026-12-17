@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo es el examen · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="./" data-id="examen-tipo" class="on" aria-current="page"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../cinematica/">Cinemática</a></h5>
+<a href="../cinematica/conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../cinematica/mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../cinematica/mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../cinematica/tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../cinematica/encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../dinamica/">Dinámica</a></h5>
+<a href="../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../energia/">Trabajo y energía</a></h5>
+<a href="../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../simuladores/">Simuladores</a></h5>
+<a href="../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../examenes/">Exámenes resueltos</a></h5>
+<a href="../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../practica/">Práctica</a></h5>
+<a href="../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="examen-tipo" data-g="Empezá acá" data-t="Cómo es el examen">
+<div class="crumb">Empezá acá › El examen</div>
+<h1>Cómo es el examen</h1>
+<p class="lead">Desde 2019 el formato es de problemas a desarrollar (antes también había preguntas de opción múltiple). En los últimos tres exámenes la estructura es esta:</p>
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Tipo</th><th>Dic 2024</th><th>Dic 2025</th><th>Feb 2026</th><th>Repaso</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Encuentro vertical</td><td>Balcón y techo</td><td>Balcón y techo</td><td>Puente y camión</td><td>Suelo y techo</td></tr>
+<tr><td>2</td><td>Encuentro (horizontal o en plano)</td><td>Moto y auto</td><td>Moto y auto</td><td>Bola y bloque en plano</td><td>Bola y bloque en plano</td></tr>
+<tr><td>3</td><td>Montacargas con balanza</td><td>Con plano y F</td><td>Con plano y F</td><td>Con mesa (ej. 5)</td><td>Con plano (ej. 5)</td></tr>
+<tr><td>4</td><td>Masas unidas</td><td>Plano y colgante con F</td><td>Plano con polea y F</td><td>Tres masas (ej. 3)</td><td>Cajas en contacto (ej. 3)</td></tr>
+<tr><td>5</td><td>Trabajo y energía</td><td>Polea, se corta la soga</td><td>Polea, se corta la soga</td><td>Persona y dos cajas (ej. 4)</td><td>Persona y dos cajas (ej. 4)</td></tr>
+</tbody></table></div>
+<h2>Cómo sumar puntos aunque no llegues al número final</h2>
+<ol class="steps">
+<li><b>Esquema con sistema de referencia.</b> Dibujá el origen, el eje y el sentido positivo. En las resoluciones oficiales siempre aparece.</li>
+<li><b>Datos e incógnitas</b> con su signo según tu eje (por ejemplo \(v_0 = +20\) m/s, \(g\) hacia abajo).</li>
+<li><b>Ecuaciones horarias o DCA</b> de cada cuerpo, escritas en general antes de poner números.</li>
+<li><b>Condición del problema</b> en una ecuación: "se cruzan" significa \(y_1 = y_2\), "altura máxima" significa \(v = 0\), "se detiene" significa \(v = 0\), "equilibrio" significa \(\sum F = 0\).</li>
+<li><b>Despejar, reemplazar y poner unidades.</b> Si te da algo raro (tiempo negativo, masa negativa), revisá signos.</li>
+<li><b>Responder exactamente lo que piden</b>: "altura medida desde el suelo", "distancia recorrida por la moto", "variación de energía de cada caja".</li>
+</ol>
+<div class="key">Los profesores escriben las justificaciones: "las tensiones son iguales porque la soga no tiene masa", "las aceleraciones son iguales porque la soga es inextensible", "N y N' son par de acción y reacción". Escribilas vos también.</div>
+
+<button class="done" data-id="examen-tipo">Marcar como entendido</button>
+<div class="pn"><a href="../plan/">← Plan para esta noche</a><a href="../formulario/">Formulario →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

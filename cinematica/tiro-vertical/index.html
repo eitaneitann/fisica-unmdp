@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiro vertical y caída libre · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../">Cinemática</a></h5>
+<a href="../conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="./" data-id="cin-vertical" class="on" aria-current="page"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="../encuentros/" data-id="cin-encuentros"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="cin-vertical" data-g="Cinemática" data-t="Tiro vertical y caída libre">
+<div class="crumb">Cinemática › Tiro vertical</div>
+<h1>Tiro vertical y caída libre</h1>
+<p class="lead">Es un MRUV donde la aceleración ya la conocés: la gravedad, \(g = 10\ \text{m/s}^2\), siempre hacia abajo. Sube frenando y baja acelerando.</p>
+<svg class="fig" data-fig="edificio" viewBox="0 0 320 210" role="img" aria-label="Edificio con balcón y techo, eje y hacia arriba"></svg>
+<h2>Sistema de referencia recomendado</h2>
+<p>Eje \(y\) hacia arriba con el origen en el <b>suelo</b>. Así todas las alturas que piden ("medida desde el suelo") salen directas. Con ese eje la aceleración vale \(-g\):</p>
+<div class="f">\[y(t)=y_0+v_0\,t-\tfrac12 g\,t^2=y_0+v_0\,t-5\,t^2\]\[v(t)=v_0-g\,t=v_0-10\,t\]</div>
+<div class="grid">
+<div class="card"><h4>Lanzado hacia arriba</h4>\(v_0 > 0\)</div>
+<div class="card"><h4>Se deja caer</h4>\(v_0 = 0\)</div>
+<div class="card"><h4>Lanzado hacia abajo</h4>\(v_0 < 0\)</div>
+</div>
+<h2>Altura máxima</h2>
+<p>En el punto más alto la velocidad es cero (pero la aceleración sigue siendo \(g\) hacia abajo):</p>
+<div class="f">\[0=v_0-g\,t_s\Rightarrow t_s=\frac{v_0}{g}\qquad y_{max}=y_0+\frac{v_0^2}{2g}\]</div>
+<p>Ejemplo: desde un balcón a 16 m, a 20 m/s: \(t_s = 2\) s y \(y_{max} = 16 + 400/20 = 36\) m.</p>
+<h2>Simetría</h2>
+<ul>
+<li>Tarda lo mismo en subir que en bajar hasta el nivel de lanzamiento: vuelve a ese nivel en \(2t_s\).</li>
+<li>Pasa por cada altura con la misma rapidez al subir y al bajar (con signo opuesto).</li>
+<li>Si vuelve al punto de partida en 4 s, entonces \(t_s=2\) s, \(v_0=20\) m/s y \(h_{max}=20\) m (pregunta de un examen viejo).</li>
+</ul>
+<h2>¿Cuándo llega al suelo?</h2>
+<p>Igualás \(y(t)=0\) y resolvés la cuadrática. Ejemplo: desde 5 m a 24 m/s: \(0 = 5+24t-5t^2\Rightarrow t = 5\) s (la otra raíz, \(-0{,}2\) s, no sirve).</p>
+<details><summary>Ejemplo resuelto: pelota a 98 m/s (guía, ej. 7)</summary><div>
+<p>a) \(v(3)=98-30=68\) m/s. b) \(y(3)=294-45=249\) m. c) \(t_s=9{,}8\) s. d) \(y_{max}=98^2/20=480{,}2\) m. e) \(v(15)=98-150=-52\) m/s: el signo negativo indica que ya está bajando.</p>
+</div></details>
+<p>Probalo en el <a href="../../simuladores/tiro-vertical/">simulador de tiro vertical</a>.</p>
+
+<button class="done" data-id="cin-vertical">Marcar como entendido</button>
+<div class="pn"><a href="../mruv/">← MRUV</a><a href="../encuentros/">Encuentros →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>

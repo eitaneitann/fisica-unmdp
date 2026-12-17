@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encuentros · Física Básica</title>
+<meta name="description" content="Sitio de estudio de Física Básica para el ingreso a Ingeniería (UNMdP): cinemática, dinámica y trabajo-energía con teoría, formulario, simuladores y exámenes resueltos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="top">
+  <button class="mb" id="mb" aria-expanded="false" aria-controls="nav">Menú</button>
+  <a class="brand" href="../../"><b>Física Básica</b></a><span class="sp"></span><small id="prog"></small>
+</header>
+<div class="wrap">
+<nav id="nav" aria-label="Temas" data-total="32">
+<h5>Empezá acá</h5>
+<a href="../../" data-id="inicio"><span>Inicio</span><span class="ck"></span></a>
+<a href="../../plan/" data-id="plan"><span>Plan para esta noche</span><span class="ck"></span></a>
+<a href="../../examen/" data-id="examen-tipo"><span>Cómo es el examen</span><span class="ck"></span></a>
+<a href="../../formulario/" data-id="formulario"><span>Formulario</span><span class="ck"></span></a>
+<h5><a href="../">Cinemática</a></h5>
+<a href="../conceptos/" data-id="cin-intro"><span>Conceptos base</span><span class="ck"></span></a>
+<a href="../mru/" data-id="cin-mru"><span>MRU</span><span class="ck"></span></a>
+<a href="../mruv/" data-id="cin-mruv"><span>MRUV</span><span class="ck"></span></a>
+<a href="../tiro-vertical/" data-id="cin-vertical"><span>Tiro vertical y caída libre</span><span class="ck"></span></a>
+<a href="./" data-id="cin-encuentros" class="on" aria-current="page"><span>Encuentros</span><span class="ck"></span></a>
+<h5><a href="../../dinamica/">Dinámica</a></h5>
+<a href="../../dinamica/leyes-de-newton/" data-id="dyn-newton"><span>Leyes de Newton</span><span class="ck"></span></a>
+<a href="../../dinamica/dca/" data-id="dyn-dca"><span>Método del DCA</span><span class="ck"></span></a>
+<a href="../../dinamica/plano-inclinado/" data-id="dyn-plano"><span>Plano inclinado</span><span class="ck"></span></a>
+<a href="../../dinamica/sistemas/" data-id="dyn-sistemas"><span>Sistemas, sogas y poleas</span><span class="ck"></span></a>
+<a href="../../dinamica/ascensor/" data-id="dyn-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<h5><a href="../../energia/">Trabajo y energía</a></h5>
+<a href="../../energia/trabajo/" data-id="en-trabajo"><span>Trabajo de una fuerza</span><span class="ck"></span></a>
+<a href="../../energia/teorema/" data-id="en-tte"><span>Teorema trabajo-energía</span><span class="ck"></span></a>
+<a href="../../energia/potencial/" data-id="en-potencial"><span>Energía potencial</span><span class="ck"></span></a>
+<h5><a href="../../simuladores/">Simuladores</a></h5>
+<a href="../../simuladores/graficos/" data-id="sim-graficos"><span>Gráficos x–t, v–t, a–t</span><span class="ck"></span></a>
+<a href="../../simuladores/tiro-vertical/" data-id="sim-vertical"><span>Tiro vertical y encuentro</span><span class="ck"></span></a>
+<a href="../../simuladores/encuentros/" data-id="sim-horizontal"><span>Encuentro horizontal</span><span class="ck"></span></a>
+<a href="../../simuladores/sistemas/" data-id="sim-plano"><span>Sistemas de masas</span><span class="ck"></span></a>
+<a href="../../simuladores/ascensor/" data-id="sim-ascensor"><span>Ascensor y balanza</span><span class="ck"></span></a>
+<a href="../../simuladores/trabajo/" data-id="sim-trabajo"><span>Trabajo y energía</span><span class="ck"></span></a>
+<h5><a href="../../examenes/">Exámenes resueltos</a></h5>
+<a href="../../examenes/2025-12-19/" data-id="ex-2025-12"><span>19/12/2025</span><span class="ck"></span></a>
+<a href="../../examenes/2026-02-13/" data-id="ex-2026-02"><span>13/02/2026</span><span class="ck"></span></a>
+<a href="../../examenes/repaso/" data-id="ex-repaso"><span>Repaso general</span><span class="ck"></span></a>
+<a href="../../examenes/2024-12-13/" data-id="ex-2024-12"><span>13/12/2024</span><span class="ck"></span></a>
+<a href="../../examenes/autoevaluaciones/" data-id="ex-autoeval"><span>Autoevaluaciones</span><span class="ck"></span></a>
+<h5><a href="../../practica/">Práctica</a></h5>
+<a href="../../practica/generador/" data-id="practica"><span>Generador tipo examen</span><span class="ck"></span></a>
+<a href="../../practica/conceptos/" data-id="quiz"><span>Preguntas conceptuales</span><span class="ck"></span></a>
+<a href="../../practica/guia/" data-id="guia-resp"><span>Respuestas de la guía</span><span class="ck"></span></a>
+<a href="../../practica/errores/" data-id="errores"><span>Errores típicos</span><span class="ck"></span></a>
+<h5>Recursos</h5>
+<a href="../../material/" data-id="material"><span>Material del campus</span><span class="ck"></span></a>
+</nav>
+<main id="main">
+<section class="pg on" id="cin-encuentros" data-g="Cinemática" data-t="Encuentros">
+<div class="crumb">Cinemática › Encuentros</div>
+<h1>Problemas de encuentro</h1>
+<p class="lead">Dos cuerpos "se cruzan", "se encuentran" o "uno alcanza al otro" cuando están en el mismo lugar en el mismo instante. Todo el problema se reduce a una ecuación.</p>
+<div class="f">\[x_1(t_e)=x_2(t_e)\]</div>
+<h2>La receta</h2>
+<ol class="steps">
+<li><b>Esquema</b> con los dos cuerpos, sus velocidades y aceleraciones como flechas.</li>
+<li><b>Un solo sistema de referencia</b> para los dos. Lo más cómodo: origen donde está uno de ellos.</li>
+<li><b>Datos con signo.</b> Un auto que viene "hacia" la moto desde 90 m tiene \(x_0=90\) y \(v_0<0\). Si además acelera (gana rapidez), su \(a\) también es negativa.</li>
+<li><b>Ecuaciones horarias</b> de cada uno.</li>
+<li><b>Igualar</b> posiciones y despejar \(t_e\).</li>
+<li><b>Validar</b>: \(t_e>0\), antes de que alguno se detenga o toque el suelo.</li>
+<li><b>Responder</b> lo que piden: posición del encuentro, distancia recorrida por cada uno, velocidad en ese momento.</li>
+</ol>
+<h2>Truco en el encuentro vertical</h2>
+<p>Si los dos están solo bajo la gravedad, los términos \(-5t^2\) son iguales y se cancelan al igualar. Queda una ecuación lineal:</p>
+<div class="f">\[y_{01}+v_{01}t=y_{02}+v_{02}t\Rightarrow t_e=\frac{y_{02}-y_{01}}{v_{01}-v_{02}}\]</div>
+<p>Ejemplo dic-2025: \(t_e = (36-16)/(20-0) = 1\) s y \(y_e = 36 - 5\cdot1^2 = 31\) m.</p>
+<h2>La trampa del vehículo que frena</h2>
+<p>Si un móvil frena, sus ecuaciones solo valen hasta que se detiene. La cuadrática del encuentro puede dar dos tiempos: descartá el que sea posterior a la detención.</p>
+<div class="box"><b>Ejemplo (dic-2025):</b> la moto va a 20 m/s y frena a 2 m/s², así que se detiene a los 10 s. La condición "recorrió 75 m" da \(75=20t-t^2\), con raíces 5 s y 15 s. La de 15 s no sirve porque la moto ya estaba quieta. Usás \(t=5\) s.</div>
+<p>Si el encuentro ocurre <b>con el vehículo ya detenido</b>, su posición queda fija en \(x_0 + d_{frenado}\). Ejemplo de autoevaluación: el auto a 30 m/s frena a 3 m/s² y se detiene a los 10 s, tras recorrer 150 m. La moto parte del reposo con 2 m/s² y lo encuentra justo ahí: recorrió \(\tfrac12\cdot2\cdot10^2=100\) m.</p>
+<h2>Encuentro en un plano inclinado</h2>
+<p>En feb-2026 y en el repaso el encuentro es sobre un plano: una bola baja y un bloque sube empujado. Es lo mismo, con el eje a lo largo del plano. La aceleración de la bola es \(g\sin\alpha\) (con 30°, 5 m/s²); la del bloque sale de \(F - mg\sin\alpha = ma\). Está resuelto en el <a href="../../examenes/2026-02-13/">examen de feb-2026</a>.</p>
+<p>Practicá con el <a href="../../simuladores/encuentros/">simulador de encuentros</a>.</p>
+
+<button class="done" data-id="cin-encuentros">Marcar como entendido</button>
+<div class="pn"><a href="../tiro-vertical/">← Tiro vertical y caída libre</a><a href="../../dinamica/leyes-de-newton/">Leyes de Newton →</a></div>
+</section>
+</main>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="../../assets/app.js"></script>
+</body>
+</html>
